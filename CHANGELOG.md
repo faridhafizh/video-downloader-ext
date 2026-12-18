@@ -4,6 +4,13 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Package manager switched from npm to pnpm (`pnpm-lock.yaml` replaces
+  `package-lock.json`; version pinned via `packageManager`).
+
 ## [2.0.0] - 2026-12-18
 
 ### Added

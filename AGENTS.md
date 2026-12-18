@@ -52,11 +52,11 @@ dependencies (`fetchFn`, `saveFile`) instead.
 ## Quality Gates (DESIGN §8) — run before calling work done
 
 ```bash
-npm run format:check   # prettier
-npm run lint           # eslint (type-checked, zero errors)
-npm run typecheck      # tsc --noEmit
-npm test               # vitest
-npm run build          # production extension in dist/
+pnpm format:check   # prettier
+pnpm lint           # eslint (type-checked, zero errors)
+pnpm typecheck      # tsc --noEmit
+pnpm test           # vitest
+pnpm build          # production extension in dist/
 python -m ruff check scripts/   # if ruff is installed
 ```
 

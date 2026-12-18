@@ -4,6 +4,7 @@
   "description": "Sniff and download video streams (MP4, HLS, WebM) on the current page.",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.21.0",
   "engines": {
     "node": ">=18.0.0"
   },

@@ -57,7 +57,7 @@ export function App() {
 
     const initialize = async (): Promise<void> => {
       if (!isExtensionContext()) {
-        // `npm run dev` preview outside a browser extension context.
+        // `pnpm dev` preview outside a browser extension context.
         setIsLoading(false);
         return;
       }

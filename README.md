@@ -27,13 +27,13 @@
 
 ## Install (developer mode)
 
-Requires Node.js ≥ 18.
+Requires Node.js ≥ 18 and [pnpm](https://pnpm.io/) (pinned via `packageManager` in `package.json`).
 
 ```bash
 git clone https://github.com/faridhafizh/video-downloader-ext.git
 cd video-downloader-ext
-npm install
-npm run build
+pnpm install
+pnpm build
 ```
 
 Then in Chrome/Edge/Brave:
@@ -54,12 +54,12 @@ Then in Chrome/Edge/Brave:
 ## Development
 
 ```bash
-npm run dev          # Vite dev server (UI preview; chrome.* APIs are inert)
-npm run build        # typecheck + production build into dist/
-npm run lint         # ESLint, type-checked
-npm run typecheck    # tsc --noEmit (strict)
-npm test             # Vitest unit + component tests
-npm run format       # Prettier (write) — format:check verifies
+pnpm dev          # Vite dev server (UI preview; chrome.* APIs are inert)
+pnpm build        # typecheck + production build into dist/
+pnpm lint         # ESLint, type-checked
+pnpm typecheck    # tsc --noEmit (strict)
+pnpm test         # Vitest unit + component tests
+pnpm format       # Prettier (write) — format:check verifies
 python scripts/resize_icon.py   # regenerate public/icons/*.png (needs the `script` extra)
 ```
 

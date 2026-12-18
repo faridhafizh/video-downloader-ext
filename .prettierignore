@@ -1,0 +1,4 @@
+# Generated lockfile: formatting it only creates churn on every install.
+pnpm-lock.yaml
+dist/
+coverage/
