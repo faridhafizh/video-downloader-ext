@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.crx
+*.zip
+
+# Environment
+.env
+.env.*
+
+# Logs & coverage
+*.log
+coverage/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Python (scripts/)
+__pycache__/
+.pytest_cache/
+*.py[cod]
